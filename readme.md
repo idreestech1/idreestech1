@@ -16,7 +16,7 @@ My name is <strong>Idrees Ud Din</strong> and I'm a <strong>Full Stack Web Devel
 ✨ Creating bugs, fixing them, and learning something new every day 😄<br>
 💻 I'm a Full Stack Web Developer specializing in the MERN Stack<br>
 🎓 I have a BS in Computer Science from Agriculture University Peshawar<br>
-💼 Currently working as an Intern at Tech Forge Solution<br>
+💼 Currently working as an Intern at Sylani Mass IT Training Center<br>
 📚 Continuously learning advanced JavaScript, backend development, system design, and scalable web applications<br>
 🎯 Goals: Become an expert Full Stack Engineer and build impactful real-world applications<br>
 🚀 I enjoy turning ideas into modern, responsive, and user-friendly digital products<br>
