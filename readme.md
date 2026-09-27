@@ -4,7 +4,7 @@
 
 <p data-importer="text" align="left">
 My name is <strong>Idrees Ud Din</strong> and I'm a <strong>Full Stack Web Developer</strong> specializing in building modern, scalable, and production-ready web applications.
-I'm from <strong>Khyber Pakhtunkhwa, Pakistan</strong>. 🇵🇰
+I'm from <strong>Khyber Pakhtunkhwa, Pakistan</strong>.
 </p>
 
 ###
